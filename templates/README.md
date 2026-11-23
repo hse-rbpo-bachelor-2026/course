@@ -28,6 +28,8 @@
 [Цепочка исправления или подтверждения свойства безопасности](defect-evidence-chain.md)
 [Цепочка автоматизированной проверки](automated-verification-chain.md)
 [Реестр находок и решений](findings-register.md)
+[Индекс свидетельств (Evidence Index)](evidence-index.md)
+[Решение о выпуске (Release Decision)](release-decision.md)
 
 Обязательный `AI_USAGE.md` создаётся независимо от существенного использования ИИ. Декларация и форма записи находятся в [политике ИИ](../ai-usage.md); отдельный шаблон не нужен.
 
